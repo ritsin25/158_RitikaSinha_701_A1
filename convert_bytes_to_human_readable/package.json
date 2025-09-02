@@ -1,0 +1,13 @@
+{
+  "name": "format-byte-to-human-readable",
+  "version": "1.0.3",
+  "description": "Convert bytes to human-readable format",
+  "main": "index.js",
+  "keywords": [
+    "bytes",
+    "format",
+    "utility"
+  ],
+  "author": "Ritika Sinha",
+  "license": "ISC"
+}
